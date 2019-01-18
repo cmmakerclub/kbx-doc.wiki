@@ -1,4 +1,4 @@
-Comming Soon.
+Coming Soon.
 
 
 <img src="https://github.com/cmmakerclub/kbx-doc/blob/master/images/1.jpg" alt="" data-canonical-src="https://github.com/cmmakerclub/kbx-doc/blob/master/images/1.jpg" width="200"  />
