@@ -8,7 +8,7 @@
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/installarduino2.PNG)
 3. ดาวน์โหลด Arduino Windows Installer
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/installarduino3.PNG)
-4. Double-click ที่โปรแกรม Windows Install
+4. Double-click ที่โปรแกรม Windows Install<br />
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/installarduino4.PNG)
 5. กด Yes เพื่ออนุญาตให้ติดตั้ง Arduino IDE
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/installarduino5.PNG)
