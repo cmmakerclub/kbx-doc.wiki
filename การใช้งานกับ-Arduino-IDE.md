@@ -2,7 +2,7 @@
 การติดตั้งโปรแกรมเพื่อใช้ในการเขียนโปรแกรมให้กับบอร์ด ESP32 หรือบอร์ดอื่น ๆ ผ่านทาง Arduino IDE โดยใช้ภาษา C++ ที่ครอบด้วยรูปแบบการเขียนโปรแกรมของ Arduino IDE เพื่อให้สามารถเขียนโปรแกรมได้ง่ายมากยิ่งขึ้น โดยการติดตั้งสามารถดาวน์โหลด IDE เวอร์ชั่น 1.8.5 หรือใหม่กว่าได้จากเว็บไซต์ arduino.cc
 
 ## ขั้นตอนการติดตั้ง Arduino IDE สำหรับใช้งาน ESP32
-1. ดาวน์โหลด Arduino IDE ตาม OS ของเครื่อง หากใช้ Windows สามารถดาวน์โหลด Windows Installer
+1. ดาวน์โหลด Arduino IDE ตาม OS ของเครื่อง หากใช้ Windows สามารถดาวน์โหลด Windows Installer<br />
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/installarduino1.PNG)
 2. กดเลือก Just Download หรือกด Contribute & Download เพื่อสนับสนุนเว็บไซต์
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/installarduino2.PNG)
