@@ -5,3 +5,4 @@ KidBright เป็นบอร์ดส่งเสริมการเรี�
 **## ขั้นตอนการติดตั้ง KidBright IDE**
 ![img](/images/install1.PNG)
 
+![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/install1.PNG)
