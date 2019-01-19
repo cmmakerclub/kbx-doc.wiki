@@ -17,7 +17,7 @@ KidBright เป็นบอร์ดส่งเสริมการเรี�
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/install6.PNG)
 7. เมื่อติดตั้งเสร็จ โปรแกรมจะอยู่ที่ C:\Users\youPCname\AppData\Local\KidBright
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/install7.PNG)
-8. โปรแกรมที่ติดตั้งเสร็จเรียบร้อย จะแสดงยังหน้า Desktop
+8. icon โปรแกรม ในหน้า Desktop
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/install8.PNG)
 9. โปรแกรมที่ติดตั้งเสร็จเรียบร้อย จะแสดงยังหน้า Desktop
 ![](https://github.com/cmmakerclub/kbx-doc/blob/master/images/install9.PNG)
