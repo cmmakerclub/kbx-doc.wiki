@@ -6,6 +6,7 @@ Spec :
 - SD Card 
 - I/O Extension support I2C, SPI, UART/PGM, และ 15 GPIO สำหรับใช้งานทั่วไป
 (KidBright Extension form Maker [LAB], MakerAsia)
+
 </br>
 
 <img src="https://github.com/cmmakerclub/kbx-doc/blob/master/images/1.jpg" alt="" data-canonical-src="https://github.com/cmmakerclub/kbx-doc/blob/master/images/1.jpg" width="150"  /> 
